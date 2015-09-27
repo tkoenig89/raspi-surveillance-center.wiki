@@ -1,2 +1,2 @@
-1. Copy **[repeatImg.sh](https://github.com/maggifix/raspi-surveillance-center/blob/master/shell_scripts/repeatImg.sh)** and **[repeatImg.sh](https://github.com/maggifix/raspi-surveillance-center/blob/master/shell_scripts/repeatImg.sh)** to your raspberry
-2. Setup **[shootImg.sh](https://github.com/maggifix/raspi-surveillance-center/blob/master/shell_scripts/shootImage.sh)** to start on boot
+1. Copy **[repeatImg.sh](https://github.com/maggifix/raspi-surveillance-center/blob/master/shell_scripts/repeatImg.sh)** and **[shootImg.sh](https://github.com/maggifix/raspi-surveillance-center/blob/master/shell_scripts/shootImage.sh)** to your raspberry
+2. Setup **[repeatImg.sh](https://github.com/maggifix/raspi-surveillance-center/blob/master/shell_scripts/repeatImg.sh)** to start on boot
