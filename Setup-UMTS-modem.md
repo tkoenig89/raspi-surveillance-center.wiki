@@ -3,6 +3,7 @@
 
 ### 2. Make sure the usb modem is in the correct mode
 Install [usb-modeswitch](http://www.draisberghof.de/usb_modeswitch/)
+
 Create a configuration for your modem (I used the [ZTE F190](https://bbs.archlinux.org/viewtopic.php?id=114567))
 
 ### 3. Use umtskeeper to handle crashes of the connection
