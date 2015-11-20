@@ -9,10 +9,8 @@ Create a configuration for your modem (I used the [ZTE F190](https://bbs.archlin
 
 ## 4. Make sure to setup everything at system boot
 change content of **/etc/rc.local** to something like this
-`
-#start modeswitch
-TODO
-#start umts keeper
-/.../umtskeeper/umtskeeper --sakisoperators "USBINTERFACE='0' OTHER='USBMODEM' USBMODEM='19d$'
 
-`
+`> #start modeswitch`
+`> TODO`
+`> #start umts keeper`
+`> /.../umtskeeper/umtskeeper --sakisoperators "USBINTERFACE='0' OTHER='USBMODEM' USBMODEM='19d$'`
